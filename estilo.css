@@ -139,3 +139,8 @@ img{height:auto}
  .portada p{font-size:17px;margin:14px 0 22px}
  .portada .caja{margin:0}.portada .fondo{top:40px;height:calc(100% - 40px)}.portada .fondo::after{height:50px}
 }
+.planes{grid-template-columns:repeat(3,1fr);gap:20px}
+.plan{padding:34px 32px}.plan>p{min-height:3.2em}
+.plan .precio{font-weight:400;font-size:16px;line-height:1.5}
+.plan .precio strong{font:400 60px/1 Anton,sans-serif;margin-right:4px}.plan .precio b{display:inline-block;margin-top:10px;font-weight:600;font-size:20px}
+@media(max-width:900px){.planes{grid-template-columns:1fr}.plan>p{min-height:0}}
